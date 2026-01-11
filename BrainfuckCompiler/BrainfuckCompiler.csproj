@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == ''">$(NETCoreSdkRuntimeIdentifier)</RuntimeIdentifier>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\BrainfuckParser\BrainfuckParser.csproj" />
+      <ProjectReference Include="..\llvmCompiler\llvmCompiler.csproj" />
+      <ProjectReference Include="..\RoslynCompiler\RoslynCompiler.csproj" />
+    </ItemGroup>
+
+</Project>
